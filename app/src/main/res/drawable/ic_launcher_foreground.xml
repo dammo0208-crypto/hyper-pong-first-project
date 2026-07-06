@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left Paddle (Neon Cyan) -->
+    <path
+        android:fillColor="#00F3FF"
+        android:pathData="M18,28h6v52h-6z" />
+        
+    <!-- Right Paddle (Neon Pink) -->
+    <path
+        android:fillColor="#FF007F"
+        android:pathData="M84,28h6v52h-6z" />
+        
+    <!-- Speed Action Trail (White/Cyan glow trail) -->
+    <path
+        android:strokeColor="#00F3FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,40 L30,32 M30,48 L22,40 M42,54 L34,54" />
+        
+    <!-- Glowing Core Ball (Neon Green) -->
+    <path
+        android:fillColor="#39FF14"
+        android:pathData="M54,54m-8,0a8,8 0 1,1 16,0a8,8 0 1,1 -16,0" />
+        
+</vector>
